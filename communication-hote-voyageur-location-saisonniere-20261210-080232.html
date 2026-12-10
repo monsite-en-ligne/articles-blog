@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Communication hôte-voyageur : avant, pendant et après le séjour en location saisonnière</title>
+<style>
+  :root { --accent: #2563EB; --accent-dark: #1d4ed8; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', Arial, sans-serif; background: #f0f2f5; min-height: 100vh; padding: 40px 20px; }
+  .container { max-width: 860px; margin: 0 auto; }
+  .header { text-align: center; margin-bottom: 40px; }
+  .header .badge { display: inline-block; background: #e8f0fe; color: var(--accent); font-size: 12px; font-weight: 600; padding: 6px 16px; border-radius: 20px; margin-bottom: 16px; letter-spacing: 1px; text-transform: uppercase; }
+  .header h1 { font-size: 28px; font-weight: 700; color: #1a1a1a; line-height: 1.3; margin-bottom: 8px; }
+  .header .meta { font-size: 14px; color: #888; }
+  .card { background: #fff; border-radius: 16px; box-shadow: 0 2px 20px rgba(0,0,0,0.06); overflow: hidden; margin-bottom: 24px; }
+  .card-header { padding: 20px 24px; border-bottom: 1px solid #f0f0f0; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .card-header h2 { font-size: 15px; font-weight: 600; color: #444; display: flex; align-items: center; gap: 8px; }
+  .card-header h2 span { font-size: 18px; }
+  .btn-copy { background: var(--accent); color: #fff; border: none; padding: 10px 20px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: background 0.2s; }
+  .btn-copy:hover { background: var(--accent-dark); }
+  .btn-copy.copied { background: #27ae60; }
+  .preview { padding: 28px 32px; font-size: 15px; line-height: 1.75; color: #2a2a2a; outline: none; }
+  .preview:focus { box-shadow: inset 0 0 0 2px #e8f0fe; }
+  .preview h2 { font-size: 20px; margin: 22px 0 10px; line-height: 1.35; }
+  .preview h3 { font-size: 17px; margin: 18px 0 8px; }
+  .preview p { margin: 0 0 14px; }
+  .preview ul { margin: 0 0 14px 20px; }
+  .preview li { margin-bottom: 6px; }
+  .preview a { color: var(--accent); }
+  .edit-hint { font-size: 12px; color: #aaa; padding: 0 32px 20px; }
+  .instructions { background: #fff; border-radius: 16px; box-shadow: 0 2px 20px rgba(0,0,0,0.06); padding: 24px; }
+  .instructions h3 { font-size: 15px; font-weight: 600; color: #444; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
+  .steps { list-style: none; }
+  .steps li { display: flex; align-items: flex-start; gap: 12px; padding: 10px 0; border-bottom: 1px solid #f5f5f5; font-size: 14px; color: #555; }
+  .steps li:last-child { border-bottom: none; }
+  .step-num { background: var(--accent); color: #fff; width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; flex-shrink: 0; }
+  .footer { text-align: center; margin-top: 32px; font-size: 12px; color: #aaa; }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <div class="header">
+    <div class="badge">📝 Article prêt à relire</div>
+    <h1>Communication hôte-voyageur : avant, pendant et après le séjour en location saisonnière</h1>
+    <div class="meta">Généré automatiquement · À relire puis publier sur votre blog</div>
+  </div>
+
+  <div style="background:#fff; border-radius:16px; box-shadow:0 2px 20px rgba(0,0,0,0.06); padding:24px; margin-bottom:24px;">
+    <div style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:1.5px; color:#888; margin-bottom:8px;">Titre de l'article</div>
+    <div style="font-size:16px; font-weight:700; color:#1a1a1a; margin-bottom:20px; padding:12px 16px; background:#f8f8f8; border-radius:8px; border-left:3px solid var(--accent);">Communication hôte-voyageur : avant, pendant et après le séjour en location saisonnière</div>
+    <div style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:1.5px; color:#888; margin-bottom:8px;">Tags suggérés</div>
+    <div style="font-size:14px; color:#1a1a1a; padding:12px 16px; background:#f8f8f8; border-radius:8px; border-left:3px solid #27ae60;">accueil voyageurs location saisonnière personnalisé</div>
+  </div>
+
+  <div style="background:#fff; border-radius:16px; box-shadow:0 2px 20px rgba(0,0,0,0.06); padding:24px; margin-bottom:24px;">
+    <div style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:1.5px; color:#888; margin-bottom:12px;">Image suggérée</div>
+    <img src="https://images.pexels.com/photos/2922313/pexels-photo-2922313.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&fm=jpg&dl=image.jpg" alt="Image suggérée" style="width:100%; height:auto; border-radius:10px; display:block;">
+    <div style="font-size:12px; color:#aaa; margin-top:10px;">Photo : Rene Terp · Pexels</div>
+  </div>
+
+  <div class="instructions">
+    <h3>📋 Comment publier sur Simplebo</h3>
+
+    <a href="https://www.loom.com/share/cbcd3f9580ef46e5ad5c27c18b121676" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; background:var(--accent, #2563EB); color:#fff; text-decoration:none; padding:11px 20px; border-radius:8px; font-size:14px; font-weight:600; margin-bottom:16px;">▶️ Voir le tutoriel vidéo</a>
+
+    <ol class="steps">
+      <li><div class="step-num">1</div><div>Connectez-vous à votre espace <strong>Simplebo</strong> et créez un <strong>nouvel article</strong></div></li>
+      <li><div class="step-num">2</div><div>Ajoutez le <strong>titre</strong>, les <strong>tags</strong> et la <strong>catégorie</strong></div></li>
+      <li><div class="step-num">3</div><div><strong>Relisez et corrigez</strong> le texte directement dans l'aperçu ci-dessous</div></li>
+      <li><div class="step-num">4</div><div>Cliquez sur <strong>Copier l'article</strong> puis collez dans le corps de l'article (la mise en forme est conservée)</div></li>
+      <li><div class="step-num">5</div><div>Si la couleur ne passe pas, utilisez plutôt <strong>Copier le code HTML</strong> dans la section HTML de Simplebo</div></li>
+      <li><div class="step-num">6</div><div>Cliquez sur <strong>Publier</strong> ✅</div></li>
+    </ol>
+  </div>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="card-header">
+      <h2><span>👀</span> Aperçu de l'article (modifiable)</h2>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button class="btn-copy" onclick="copyRich(this)">📋 Copier l'article</button>
+        <button class="btn-copy" style="background:#888;" onclick="copyHtml(this)">&lt;/&gt; Copier le code HTML</button>
+      </div>
+    </div>
+    <div id="article-preview" class="preview" contenteditable="true"><p>Un accueil voyageurs en location saisonnière personnalisé ne se limite pas à remettre les clés le jour J. Il commence bien avant l'arrivée, se prolonge tout au long du séjour et ne s'arrête pas au moment du départ. La communication entre l'hôte et le voyageur est le fil invisible qui relie chaque étape de cette expérience. Quand elle est fluide, anticipée et chaleureuse, elle transforme une simple réservation en souvenir marquant. Quand elle est négligée, même le plus beau logement perd de son éclat. Voici comment structurer cette communication pour chaque phase du séjour.</p>
+
+<h2>Avant le séjour : poser les bases d'une relation de confiance</h2>
+
+<h3>Le premier message après la réservation</h3>
+
+<p>Dès la confirmation de réservation, le voyageur entre dans une phase d'attente mêlée d'enthousiasme et parfois d'incertitude. C'est le moment idéal pour envoyer un message personnalisé qui rassure et donne le ton. Ce premier contact doit être court, chaleureux et contenir trois éléments essentiels :</p>
+
+<ul>
+<li>Un remerciement sincère pour le choix du logement</li>
+<li>Une présentation rapide de vous en tant qu'hôte (prénom, disponibilité, lien local)</li>
+<li>Une invitation à poser des questions librement</li>
+</ul>
+
+<p>Ce message n'a pas besoin d'être long. Il doit simplement montrer au voyageur qu'il n'a pas réservé un logement anonyme, mais qu'une personne réelle se soucie de son séjour.</p>
+
+<h3>Le message pré-arrivée : anticiper les besoins</h3>
+
+<p>Entre 48 et 72 heures avant l'arrivée, un second message s'impose. Celui-ci est plus pratique. Il doit couvrir les informations logistiques indispensables sans noyer le voyageur sous un flot de détails. Les points à aborder :</p>
+
+<ul>
+<li>L'heure et la procédure de check-in (en personne ou en autonomie)</li>
+<li>Les coordonnées GPS précises ou un repère visuel si le logement est en zone rurale</li>
+<li>Le code d'accès ou les modalités de remise des clés</li>
+<li>Un rappel des équipements disponibles (linge, cuisine, Wi-Fi)</li>
+<li>Un lien vers le livret d'accueil numérique ou papier, si vous en avez préparé un</li>
+</ul>
+
+<p>En zone rurale, comme dans les Deux-Sèvres par exemple, indiquer un itinéraire clair est particulièrement précieux. Les GPS ne sont pas toujours fiables dans les hameaux isolés, et une précision comme « tournez après le lavoir en pierre » peut éviter bien des frustrations.</p>
+
+<h3>Check-in autonome ou accueil en personne : adapter la communication</h3>
+
+<p>Le <strong>check-in autonome en location saisonnière</strong> séduit de plus en plus de voyageurs, surtout ceux qui arrivent tard. Mais autonomie ne signifie pas absence de contact. Un message envoyé en fin de journée pour s'assurer que tout s'est bien passé compense parfaitement l'absence physique. Pour l'accueil en personne, préparez quelques mots sur le quartier, les commerces proches et vos recommandations personnelles. Cette conversation de cinq minutes crée un lien que le voyageur n'oubliera pas.</p>
+
+<h2>Pendant le séjour : être présent sans être envahissant</h2>
+
+<h3>Le message du lendemain matin</h3>
+
+<p>Le lendemain de l'arrivée, un court message de suivi fait toute la différence. Il montre que vous êtes attentif sans être intrusif. Une formulation simple suffit : « Bonjour, j'espère que votre première nuit s'est bien passée. N'hésitez pas si vous avez la moindre question. » Ce petit geste ouvre la porte à la communication hôte voyageur Airbnb de qualité, celle qui permet au voyageur de signaler un souci mineur avant qu'il ne devienne un motif d'insatisfaction.</p>
+
+<h3>Partager des recommandations locales au bon moment</h3>
+
+<p>Plutôt que de tout envoyer d'un bloc à l'arrivée, distillez vos recommandations au fil du séjour. Un message le samedi matin pour signaler le marché du village, une suggestion de balade si la météo s'annonce belle, une adresse de restaurant si le voyageur mentionne qu'il cherche où dîner. Ce dosage intelligent transforme votre rôle : vous passez de simple hôte à véritable ambassadeur de votre territoire.</p>
+
+<h3>Le livret d'accueil : numérique ou papier ?</h3>
+
+<p>Le <strong>livret d'accueil numérique ou papier</strong> reste un outil incontournable pour centraliser les informations pratiques. Le format numérique (PDF envoyé par message ou QR code affiché dans le logement) a l'avantage d'être modifiable facilement et consultable sur téléphone. Le format papier, posé sur la table du salon, a un charme plus personnel et convient aux séjours en famille ou aux voyageurs moins connectés. L'idéal est de proposer les deux.</p>
+
+<p>Un bon livret contient :</p>
+
+<ul>
+<li>Le fonctionnement des équipements (chaudière, machine à laver, volets)</li>
+<li>Les consignes de tri des déchets</li>
+<li>Les numéros utiles (pharmacie, médecin, urgences)</li>
+<li>Vos recommandations de restaurants, marchés et activités</li>
+<li>Les règles de vie du logement formulées avec bienveillance</li>
+</ul>
+
+<h3>Kit de bienvenue et panier gourmand : marquer les esprits dès l'arrivée</h3>
+
+<p>Un <strong>kit de bienvenue voyageurs</strong> bien pensé n'a pas besoin d'être coûteux pour être efficace. Quelques idées concrètes qui fonctionnent particulièrement bien :</p>
+
+<ul>
+<li>Une bouteille d'eau fraîche et un mot manuscrit</li>
+<li>Des dosettes de café et de thé de qualité</li>
+<li>Un savon artisanal local</li>
+<li>Une carte postale de la région</li>
+</ul>
+
+<p>Pour aller plus loin, un <strong>panier gourmand local</strong> composé de produits du terroir (miel, biscuits, confiture, fromage de chèvre) ancre le séjour dans une identité régionale forte. Dans les Deux-Sèvres, les producteurs locaux ne manquent pas, et ce type d'attention génère systématiquement des commentaires élogieux. C'est un investissement modeste qui se rembourse largement en avis cinq étoiles.</p>
+
+<h2>Après le séjour : transformer le départ en fidélisation</h2>
+
+<h3>Le message de remerciement post-départ</h3>
+
+<p>Trop d'hôtes considèrent que la relation s'arrête au check-out. C'est une erreur. Un message de remerciement envoyé dans les deux heures suivant le départ montre votre professionnalisme et ouvre naturellement la porte à l'avis. Ce message doit être sincère, personnel et non transactionnel. Mentionnez un détail du séjour si possible : « J'espère que votre visite au marché de Chef-Boutonne vous a plu ! »</p>
+
+<h3>Solliciter l'avis au bon moment</h3>
+
+<p>La demande d'avis est un art délicat. Trop tôt, elle paraît pressante. Trop tard, le voyageur a oublié les détails. Le créneau idéal se situe entre 24 et 48 heures après le départ. Formulez votre demande comme une invitation et non comme une obligation. Si le séjour s'est bien passé, la plupart des voyageurs répondent favorablement à une sollicitation formulée avec authenticité.</p>
+
+<p>Selon les <a href='https://www.airbnb.fr/help/article/1257' rel='nofollow'>recommandations d'Airbnb</a>, les avis détaillés et récents comptent parmi les critères les plus influents pour le classement d'une annonce dans les résultats de recherche.</p>
+
+<h3>Garder le lien pour les séjours futurs</h3>
+
+<p>Un voyageur satisfait est un voyageur qui peut revenir ou recommander votre logement. Pensez à envoyer un message quelques mois plus tard, à l'approche d'une saison ou d'un événement local, pour rappeler que votre logement est disponible. Cette relance, discrète et espacée, entretient la relation sans la forcer.</p>
+
+<h2>Les outils pour structurer votre communication hôte voyageur</h2>
+
+<p>Pour maintenir cette qualité de communication sans y consacrer des heures chaque jour, quelques outils simples peuvent vous aider :</p>
+
+<ul>
+<li>Les modèles de messages programmés sur les plateformes (Airbnb propose des réponses rapides paramétrables)</li>
+<li>Un livret d'accueil numérique hébergé en ligne et actualisable à tout moment</li>
+<li>Un tableau de suivi des séjours avec les dates clés de chaque message à envoyer</li>
+<li>Un carnet de recommandations locales que vous enrichissez au fil des saisons</li>
+</ul>
+
+<p>L'automatisation ne doit jamais remplacer la sincérité. Un message programmé avec un prénom bien placé et une touche personnelle reste infiniment plus efficace qu'un texte générique envoyé à la main.</p>
+
+<h2>Faire de la communication un avantage concurrentiel</h2>
+
+<p>Dans un marché où les logements se ressemblent de plus en plus, la qualité de la relation humaine devient le véritable facteur différenciant. Un accueil voyageurs en location saisonnière personnalisé repose autant sur les échanges que sur la décoration ou les équipements. Chaque message est une occasion de montrer qui vous êtes, de valoriser votre territoire et de construire une réputation solide.</p>
+
+<p>Chez <a href='/'>Entre Rives & Terre</a>, cette approche est au cœur de chaque séjour. Angeline accompagne les propriétaires des Deux-Sèvres dans la mise en place d'une communication soignée à chaque étape, pour que chaque voyageur reparte avec l'envie de revenir. Si vous souhaitez déléguer cette dimension essentielle de votre activité de location saisonnière, n'hésitez pas à prendre contact pour en discuter.</p></div>
+    <div class="edit-hint">✏️ Corrigez le texte ici si besoin, puis cliquez sur « Copier l'article » et collez-le dans le corps de votre article Simplebo. La mise en forme est conservée.</div>
+  </div>
+
+  <div class="footer">
+    Généré automatiquement par Mon Site En Ligne · Ne pas partager ce lien
+  </div>
+
+</div>
+
+<script>
+function flash(btn, label) {
+  btn.innerHTML = '✅ Copié !';
+  btn.classList.add('copied');
+  setTimeout(function () { btn.innerHTML = label; btn.classList.remove('copied'); }, 3000);
+}
+
+function selectAndCopy(el) {
+  var range = document.createRange();
+  range.selectNodeContents(el);
+  var sel = window.getSelection();
+  sel.removeAllRanges();
+  sel.addRange(range);
+  try { document.execCommand('copy'); } catch (e) {}
+  sel.removeAllRanges();
+}
+
+function copyRich(btn) {
+  var el = document.getElementById('article-preview');
+  var html = el.innerHTML.trim();
+  var text = el.innerText.trim();
+  if (navigator.clipboard && window.ClipboardItem) {
+    var item = new ClipboardItem({
+      'text/html': new Blob([html], { type: 'text/html' }),
+      'text/plain': new Blob([text], { type: 'text/plain' })
+    });
+    navigator.clipboard.write([item]).then(function () {
+      flash(btn, '📋 Copier l\'article');
+    }).catch(function () { selectAndCopy(el); flash(btn, '📋 Copier l\'article'); });
+  } else {
+    selectAndCopy(el);
+    flash(btn, '📋 Copier l\'article');
+  }
+}
+
+function copyHtml(btn) {
+  var html = document.getElementById('article-preview').innerHTML.trim();
+  navigator.clipboard.writeText(html).then(function () {
+    flash(btn, '&lt;/&gt; Copier le code HTML');
+  }).catch(function () {
+    var ta = document.createElement('textarea');
+    ta.value = html; document.body.appendChild(ta); ta.select();
+    document.execCommand('copy'); document.body.removeChild(ta);
+    flash(btn, '&lt;/&gt; Copier le code HTML');
+  });
+}
+</script>
+
+</body>
+</html>
