@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reporting, urgences, checklist : ce que fait concrètement une conciergerie pour un propriétaire absent</title>
+<style>
+  :root { --accent: #2563EB; --accent-dark: #1d4ed8; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', Arial, sans-serif; background: #f0f2f5; min-height: 100vh; padding: 40px 20px; }
+  .container { max-width: 860px; margin: 0 auto; }
+  .header { text-align: center; margin-bottom: 40px; }
+  .header .badge { display: inline-block; background: #e8f0fe; color: var(--accent); font-size: 12px; font-weight: 600; padding: 6px 16px; border-radius: 20px; margin-bottom: 16px; letter-spacing: 1px; text-transform: uppercase; }
+  .header h1 { font-size: 28px; font-weight: 700; color: #1a1a1a; line-height: 1.3; margin-bottom: 8px; }
+  .header .meta { font-size: 14px; color: #888; }
+  .card { background: #fff; border-radius: 16px; box-shadow: 0 2px 20px rgba(0,0,0,0.06); overflow: hidden; margin-bottom: 24px; }
+  .card-header { padding: 20px 24px; border-bottom: 1px solid #f0f0f0; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .card-header h2 { font-size: 15px; font-weight: 600; color: #444; display: flex; align-items: center; gap: 8px; }
+  .card-header h2 span { font-size: 18px; }
+  .btn-copy { background: var(--accent); color: #fff; border: none; padding: 10px 20px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: background 0.2s; }
+  .btn-copy:hover { background: var(--accent-dark); }
+  .btn-copy.copied { background: #27ae60; }
+  .preview { padding: 28px 32px; font-size: 15px; line-height: 1.75; color: #2a2a2a; outline: none; }
+  .preview:focus { box-shadow: inset 0 0 0 2px #e8f0fe; }
+  .preview h2 { font-size: 20px; margin: 22px 0 10px; line-height: 1.35; }
+  .preview h3 { font-size: 17px; margin: 18px 0 8px; }
+  .preview p { margin: 0 0 14px; }
+  .preview ul { margin: 0 0 14px 20px; }
+  .preview li { margin-bottom: 6px; }
+  .preview a { color: var(--accent); }
+  .edit-hint { font-size: 12px; color: #aaa; padding: 0 32px 20px; }
+  .instructions { background: #fff; border-radius: 16px; box-shadow: 0 2px 20px rgba(0,0,0,0.06); padding: 24px; }
+  .instructions h3 { font-size: 15px; font-weight: 600; color: #444; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
+  .steps { list-style: none; }
+  .steps li { display: flex; align-items: flex-start; gap: 12px; padding: 10px 0; border-bottom: 1px solid #f5f5f5; font-size: 14px; color: #555; }
+  .steps li:last-child { border-bottom: none; }
+  .step-num { background: var(--accent); color: #fff; width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; flex-shrink: 0; }
+  .footer { text-align: center; margin-top: 32px; font-size: 12px; color: #aaa; }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <div class="header">
+    <div class="badge">📝 Article prêt à relire</div>
+    <h1>Reporting, urgences, checklist : ce que fait concrètement une conciergerie pour un propriétaire absent</h1>
+    <div class="meta">Généré automatiquement · À relire puis publier sur votre blog</div>
+  </div>
+
+  <div style="background:#fff; border-radius:16px; box-shadow:0 2px 20px rgba(0,0,0,0.06); padding:24px; margin-bottom:24px;">
+    <div style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:1.5px; color:#888; margin-bottom:8px;">Titre de l'article</div>
+    <div style="font-size:16px; font-weight:700; color:#1a1a1a; margin-bottom:20px; padding:12px 16px; background:#f8f8f8; border-radius:8px; border-left:3px solid var(--accent);">Reporting, urgences, checklist : ce que fait concrètement une conciergerie pour un propriétaire absent</div>
+    <div style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:1.5px; color:#888; margin-bottom:8px;">Tags suggérés</div>
+    <div style="font-size:14px; color:#1a1a1a; padding:12px 16px; background:#f8f8f8; border-radius:8px; border-left:3px solid #27ae60;">gérer location Airbnb à distance propriétaire</div>
+  </div>
+
+  <div style="background:#fff; border-radius:16px; box-shadow:0 2px 20px rgba(0,0,0,0.06); padding:24px; margin-bottom:24px;">
+    <div style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:1.5px; color:#888; margin-bottom:12px;">Image suggérée</div>
+    <img src="https://images.pexels.com/photos/5371582/pexels-photo-5371582.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&fm=jpg&dl=image.jpg" alt="Image suggérée" style="width:100%; height:auto; border-radius:10px; display:block;">
+    <div style="font-size:12px; color:#aaa; margin-top:10px;">Photo : cottonbro studio · Pexels</div>
+  </div>
+
+  <div class="instructions">
+    <h3>📋 Comment publier sur Simplebo</h3>
+    <ol class="steps">
+      <li><div class="step-num">1</div><div>Connectez-vous à votre espace <strong>Simplebo</strong> et créez un <strong>nouvel article</strong></div></li>
+      <li><div class="step-num">2</div><div>Ajoutez le <strong>titre</strong>, les <strong>tags</strong> et la <strong>catégorie</strong></div></li>
+      <li><div class="step-num">3</div><div><strong>Relisez et corrigez</strong> le texte directement dans l'aperçu ci-dessous</div></li>
+      <li><div class="step-num">4</div><div>Cliquez sur <strong>Copier l'article</strong> puis collez dans le corps de l'article (la mise en forme est conservée)</div></li>
+      <li><div class="step-num">5</div><div>Si la couleur ne passe pas, utilisez plutôt <strong>Copier le code HTML</strong> dans la section HTML de Simplebo</div></li>
+      <li><div class="step-num">6</div><div>Cliquez sur <strong>Publier</strong> ✅</div></li>
+    </ol>
+  </div>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="card-header">
+      <h2><span>👀</span> Aperçu de l'article (modifiable)</h2>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button class="btn-copy" onclick="copyRich(this)">📋 Copier l'article</button>
+        <button class="btn-copy" style="background:#888;" onclick="copyHtml(this)">&lt;/&gt; Copier le code HTML</button>
+      </div>
+    </div>
+    <div id="article-preview" class="preview" contenteditable="true"><p>Vous possédez un appartement à Marseille mais vivez à Paris, Lyon ou même à l'étranger. Vous savez que votre bien pourrait générer des revenus en location courte durée, mais une question vous bloque : comment suivre concrètement une location Airbnb à distance quand on est propriétaire absent ? Entre les arrivées tardives, les urgences plomberie un dimanche soir et le suivi des performances, tout semble compliqué à coordonner depuis un écran de téléphone. C'est précisément là qu'intervient une conciergerie locale. Pas avec de vagues promesses, mais avec des actions concrètes, structurées et documentées. Voici ce qui se passe réellement quand vous confiez votre logement à une équipe de terrain.</p>
+
+<h2>Le reporting : savoir exactement ce qui se passe chez vous, sans y être</h2>
+
+<p>Le premier besoin d'un propriétaire non-résident, c'est la visibilité. Pas un mail vague une fois par mois, mais un suivi régulier qui répond aux vraies questions : combien de nuits réservées, quel chiffre d'affaires, quel retour voyageur, quel état du logement ?</p>
+
+<h3>Ce que contient un bon reporting de conciergerie</h3>
+
+<ul>
+<li><strong>Taux d'occupation mensuel</strong> avec comparaison au mois précédent et à la saisonnalité locale</li>
+<li><strong>Revenus nets détaillés</strong>, après commissions des plateformes et frais de service</li>
+<li><strong>Notes et commentaires voyageurs</strong>, avec analyse des points positifs et axes d'amélioration</li>
+<li><strong>Photos du logement</strong> après chaque passage de l'équipe ménage, pour confirmer l'état des lieux</li>
+<li><strong>Alertes maintenance</strong> : petites réparations effectuées, remplacements de consommables, usure constatée</li>
+</ul>
+
+<p>Chez une conciergerie familiale comme celle d'Hubert et Angélique aux Pennes-Mirabeau, le reporting ne se limite pas à un tableau Excel automatisé. Il s'accompagne d'échanges humains, par téléphone ou message, pour contextualiser les chiffres. Un taux d'occupation en baisse en janvier à Marseille n'a rien d'alarmant. Encore faut-il que quelqu'un vous l'explique avec le recul du terrain.</p>
+
+<h3>La fréquence idéale du suivi propriétaire</h3>
+
+<p>Un reporting mensuel constitue la base. Mais les meilleures conciergeries ajoutent des notifications en temps réel : nouvelle réservation confirmée, avis publié, incident signalé. Vous restez informé sans avoir à demander. C'est la différence entre déléguer à l'aveugle et déléguer en confiance.</p>
+
+<h2>Les urgences : la raison numéro un de faire appel à une conciergerie locale</h2>
+
+<p>Fuite d'eau à 23h, serrure bloquée le jour de l'arrivée, panne de chauffe-eau en plein mois de décembre. Ces situations ne préviennent pas. Et quand 400 kilomètres vous séparent de votre logement, vous avez besoin de quelqu'un qui décroche, se déplace et résout le problème. Rapidement.</p>
+
+<h3>Comment une conciergerie traite les urgences concrètement</h3>
+
+<ul>
+<li><strong>Réseau d'artisans locaux identifié à l'avance</strong> : plombier, serrurier, électricien, chacun joignable en urgence avec des délais d'intervention connus</li>
+<li><strong>Protocole de décision clair</strong> : en dessous d'un certain montant, l'intervention est lancée sans attendre votre validation pour ne pas retarder le séjour du voyageur</li>
+<li><strong>Communication immédiate au propriétaire</strong> avec photos, devis et explication de la situation</li>
+<li><strong>Prise en charge du voyageur</strong> : relogement temporaire si nécessaire, communication transparente, compensation éventuelle pour préserver votre note</li>
+</ul>
+
+<p>Un propriétaire basé à Paris qui loue son appartement à Marseille ne peut pas appeler un plombier qu'il ne connaît pas dans un quartier qu'il fréquente deux fois par an. La conciergerie joue ici un rôle d'intermédiaire de terrain irremplaçable. Selon <a href='https://www.service-public.fr/particuliers/vosdroits/F2042' rel='nofollow'>Service Public</a>, les obligations du propriétaire en matière de logement décent restent les mêmes, que l'on soit sur place ou non. Déléguer la coordination opérationnelle ne vous exonère pas de vos responsabilités, mais vous permet de les assumer correctement malgré la distance.</p>
+
+<h2>La checklist : l'outil invisible qui garantit la qualité constante</h2>
+
+<p>Ce qui distingue une conciergerie professionnelle d'un simple service de ménage, c'est la standardisation. Chaque arrivée, chaque départ, chaque intervention suit un protocole. Pas par rigidité, mais parce que la régularité est ce qui génère des notes à 5 étoiles sur le long terme.</p>
+
+<h3>Checklist type entre chaque voyageur</h3>
+
+<ul>
+<li>Inspection complète du logement : murs, sols, mobilier, électroménager</li>
+<li>Nettoyage professionnel selon un protocole pièce par pièce</li>
+<li>Remplacement du linge de lit et de bain (blanchisserie dédiée)</li>
+<li>Vérification des consommables : café, savon, papier toilette, éponges</li>
+<li>Test des équipements sensibles : Wi-Fi, télévision, plaques de cuisson, chauffe-eau</li>
+<li>Mise en place de l'accueil : guide voyageur, clés ou boîtier sécurisé, message de bienvenue</li>
+<li>Photos post-ménage envoyées au propriétaire</li>
+</ul>
+
+<p>Cette checklist n'est pas théorique. Elle est exécutée physiquement, à chaque rotation de voyageur. Quand un logement accueille 15 à 20 séjours par mois en haute saison, c'est cette rigueur opérationnelle qui fait la différence entre un 4.2 et un 4.9 sur Airbnb.</p>
+
+<h3>L'adaptation aux spécificités de chaque logement</h3>
+
+<p>Tous les biens ne fonctionnent pas de la même manière. Un studio en centre-ville de Marseille avec une terrasse sur le Vieux-Port n'a pas les mêmes points de vigilance qu'une maison familiale avec jardin du côté d'Aix-en-Provence. La conciergerie adapte sa checklist : arrosage des plantes, vérification de la piscine, aération spécifique selon l'orientation du logement. Cette personnalisation se construit avec le temps, au fil de la relation entre le propriétaire et l'équipe sur place.</p>
+
+<h2>Ce que cela change concrètement pour un propriétaire absent</h2>
+
+<p>Déléguer à une conciergerie structurée, ce n'est pas simplement se décharger d'une corvée. C'est transformer un bien immobilier distant en source de revenus fiable, sans stress et sans mauvaise surprise. Concrètement, cela signifie :</p>
+
+<ul>
+<li>Ne plus recevoir de messages paniqués de voyageurs sans savoir quoi répondre</li>
+<li>Ne plus craindre l'état du logement entre deux séjours</li>
+<li>Avoir une vision claire de la rentabilité de son investissement</li>
+<li>Maintenir une note élevée sur les plateformes, ce qui alimente un cercle vertueux de réservations</li>
+<li>Pouvoir prendre des décisions éclairées sur l'évolution du bien (travaux, ameublement, tarification)</li>
+</ul>
+
+<img src='gerer-location-airbnb-distance-proprietaire-conciergerie.jpg' alt='Propriétaire absent qui suit sa location Airbnb à distance grâce au reporting conciergerie' />
+
+<h2>Confier son logement : un acte de confiance qui repose sur des preuves</h2>
+
+<p>La confiance ne se décrète pas. Elle se construit avec des rapports réguliers, des photos après chaque ménage, des réponses rapides quand quelque chose ne va pas et une transparence totale sur les chiffres. C'est exactement ce que propose une conciergerie familiale ancrée localement dans les Bouches-du-Rhône, qui connaît les spécificités du marché marseillais et provençal.</p>
+
+<p>Si vous êtes propriétaire d'un logement entre Marseille et Aix-en-Provence et que la distance vous freine, le premier pas est souvent le plus simple : prendre contact pour poser vos questions, sans engagement. <a href='/'>Découvrez l'approche d'Hubert et Angélique</a> et voyez si leur manière de travailler correspond à ce que vous recherchez. Un échange de quelques minutes suffit souvent à transformer l'hésitation en sérénité.</p></div>
+    <div class="edit-hint">✏️ Corrigez le texte ici si besoin, puis cliquez sur « Copier l'article » et collez-le dans le corps de votre article Simplebo. La mise en forme est conservée.</div>
+  </div>
+
+  <div class="footer">
+    Généré automatiquement par Mon Site En Ligne · Ne pas partager ce lien
+  </div>
+
+</div>
+
+<script>
+function flash(btn, label) {
+  btn.innerHTML = '✅ Copié !';
+  btn.classList.add('copied');
+  setTimeout(function () { btn.innerHTML = label; btn.classList.remove('copied'); }, 3000);
+}
+
+function selectAndCopy(el) {
+  var range = document.createRange();
+  range.selectNodeContents(el);
+  var sel = window.getSelection();
+  sel.removeAllRanges();
+  sel.addRange(range);
+  try { document.execCommand('copy'); } catch (e) {}
+  sel.removeAllRanges();
+}
+
+function copyRich(btn) {
+  var el = document.getElementById('article-preview');
+  var html = el.innerHTML.trim();
+  var text = el.innerText.trim();
+  if (navigator.clipboard && window.ClipboardItem) {
+    var item = new ClipboardItem({
+      'text/html': new Blob([html], { type: 'text/html' }),
+      'text/plain': new Blob([text], { type: 'text/plain' })
+    });
+    navigator.clipboard.write([item]).then(function () {
+      flash(btn, '📋 Copier l\'article');
+    }).catch(function () { selectAndCopy(el); flash(btn, '📋 Copier l\'article'); });
+  } else {
+    selectAndCopy(el);
+    flash(btn, '📋 Copier l\'article');
+  }
+}
+
+function copyHtml(btn) {
+  var html = document.getElementById('article-preview').innerHTML.trim();
+  navigator.clipboard.writeText(html).then(function () {
+    flash(btn, '&lt;/&gt; Copier le code HTML');
+  }).catch(function () {
+    var ta = document.createElement('textarea');
+    ta.value = html; document.body.appendChild(ta); ta.select();
+    document.execCommand('copy'); document.body.removeChild(ta);
+    flash(btn, '&lt;/&gt; Copier le code HTML');
+  });
+}
+</script>
+
+</body>
+</html>
